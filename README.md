@@ -1,11 +1,8 @@
 # retail-store-inventory-sales-analysis
 Python project for retail inventory management, sales data analysis, data visualization, and sales prediction.
-::writing{variant="document" id="63821"}
 # Retail Store Inventory and Sales Analysis System
-
 ## Project Overview
 This project is developed using Python to manage retail store inventory and analyse sales data. It generates useful business insights through reports, data analysis, visualizations, and sales prediction.
-
 ## Features
 - Product Search
 - Stock Management
@@ -18,7 +15,6 @@ This project is developed using Python to manage retail store inventory and anal
 - Best-Selling Product Identification
 - Sales Prediction using Linear Regression
 - Data Visualization through Graphs
-
 ## Technologies Used
 - Python
 - Pandas
@@ -44,4 +40,3 @@ Through this project, I learned Python programming, object-oriented programming,
 
 ## Author
 BCA Student Project
-:::
